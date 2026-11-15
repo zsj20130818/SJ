@@ -1,0 +1,24 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "ghjds:tnt_to_tnt_max"
+    },
+    "tags": ["crafting_table"],
+    "ingredients": [
+      {"item": "minecraft:tnt"},
+      {"item": "minecraft:tnt"},
+      {"item": "minecraft:tnt"},
+      {"item": "minecraft:tnt"},
+      {"item": "minecraft:tnt"},
+      {"item": "minecraft:tnt"},
+      {"item": "minecraft:tnt"},
+      {"item": "minecraft:tnt"},
+      {"item": "minecraft:tnt"}
+    ],
+    "result": {
+      "item": "ghjds:tnt_max",
+      "count": 1
+    }
+  }
+}

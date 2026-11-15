@@ -1,0 +1,24 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "ghjds:tnt_max_to_nuke"
+    },
+    "tags": ["crafting_table"],
+    "ingredients": [
+      {"item": "ghjds:tnt_max"},
+      {"item": "ghjds:tnt_max"},
+      {"item": "ghjds:tnt_max"},
+      {"item": "ghjds:tnt_max"},
+      {"item": "ghjds:tnt_max"},
+      {"item": "ghjds:tnt_max"},
+      {"item": "ghjds:tnt_max"},
+      {"item": "ghjds:tnt_max"},
+      {"item": "ghjds:tnt_max"}
+    ],
+    "result": {
+      "item": "ghjds:nuke",
+      "count": 1
+    }
+  }
+}
